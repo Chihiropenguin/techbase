@@ -1,0 +1,100 @@
+:root{
+  --bg:#f6f7fb; 
+  --card:#fff; 
+  --text:#24292e; 
+  --muted:#667085;
+  --line:#dadde2; 
+  --primary:#5689f7; 
+  --danger:#f05e5e;
+}
+
+*{box-sizing:border-box}
+
+/* body */
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans JP",sans-serif;
+  margin:24px; 
+  background:var(--bg); 
+  color:var(--text);
+}
+
+.app{
+  max-width:900px; 
+  margin:auto; 
+  background:var(--card); 
+  border-radius:14px;
+  padding:18px; 
+  box-shadow:0 10px 24px rgba(0,0,0,.06);
+}
+
+h1{
+  font-size: 60px;
+  text-align: center;
+  font-family: 'Pacifico';
+  margin:.2em 0 .6em}
+
+.row{
+  display:flex; 
+  flex-wrap:wrap; 
+  gap:8px; 
+  align-items:center; 
+  margin-bottom:12px
+}
+
+select,input[type="text"]{
+  padding:10px; 
+  border-radius:8px; 
+  border:1px solid var(--line);
+}
+
+/* ボタン */
+button{
+  padding:10px 14px; 
+  border-radius:10px; 
+  border:1px solid var(--line);
+  background:#f9fafb; 
+  cursor:pointer;
+}
+button:active{transform:translateY(1px)}
+button.primary{background:var(--primary); color:#fff; border-color:var(--primary)}
+button.danger{background:var(--danger); color:#fff; border-color:var(--danger)}
+
+.spacer{flex:1}
+.hint{color:var(--muted); font-size:12px; line-height:1.6}
+
+/* リスト */
+ul{list-style:none; padding:0; margin:10px 0 0}
+li{
+  display:flex; align-items:center; gap:8px; padding:10px 12px;
+  border:1px solid #eee; border-radius:10px; margin-bottom:8px; background:#fff;
+}
+li .name{flex:1}
+
+/* ボタン行 */
+.tools{
+  display:flex; 
+  gap:8px; 
+  flex-wrap:wrap; 
+  margin-top:10px
+}
+.addrow{
+  display:flex; 
+  gap:8px; 
+  margin-top:12px; 
+  flex-wrap:wrap
+}
+
+footer {
+    background-color: #24292e;
+    color: #fff;
+    font-size: 0.5rem;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+/* 印刷時は操作UIを非表示に */
+@media screen and (max-width: 414px) {
+  body{background:#fff}
+  .app{box-shadow:none}
+  .row,.tools,.addrow,.hint{display:none}
+}

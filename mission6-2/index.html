@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex"/>
+    <link rel="stylesheet" href="./reset.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>持ち物チェックリスト</title>
+    <h1>持ち物チェックリスト</h1>
+</head>
+
+<body>
+  <div class="app">
+    <div class="row">
+      <label>シーン：
+        <select id="scene"></select>
+      </label>
+      <button id="sceneAdd">シーン追加</button>
+      <button id="sceneRename">名称変更</button>
+      <button id="sceneDelete" class="danger">削除</button>
+      <span class="spacer"></span>
+      <button id="print">印刷 / PDF保存</button>
+    </div>
+
+    <ul id="list"></ul>
+
+    <div class="tools">
+      <button id="checkAll">すべてチェック</button>
+      <button id="uncheckAll">チェックを外す</button>
+      <button id="clearAll" class="danger">データ（Cookie）全削除</button>
+    </div>
+
+    <div class="addrow">
+      <input type="text" id="addInput" placeholder="持ち物を追加（例：名札、履歴書、ACアダプタ）" />
+      <button id="addItem" class="primary">追加</button>
+    </div>
+
+    <p class="hint">
+      データはこのブラウザの cookieに保存されます（180日）。別端末・別ブラウザには同期されません。<br/>
+      ※ cookieはサイズ制限（目安4KB/ドメイン）があります。大きくし過ぎると保存できない場合があります。
+    </p>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+
+    <!-- fotter -->
+	<footer>
+      <p>&copy; 2025 tech chihiro</p>
+  </footer>
+
+</html>
